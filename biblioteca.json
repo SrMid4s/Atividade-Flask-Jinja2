@@ -1,0 +1,24 @@
+[
+    {
+        "isbn": null,
+        "ano_publicacao": null,
+        "autor": "Hebr",
+        "editora": "fsdfger",
+        "genero": "fsdfws",
+        "localizacao": "ali",
+        "paginas": "12",
+        "status": "ativo",
+        "titulo": "Altas"
+    },
+    {
+        "isbn": "12",
+        "ano_publicacao": null,
+        "autor": "21",
+        "editora": "adsad",
+        "genero": "ada",
+        "localizacao": "sadasdasdasd",
+        "paginas": "dasdasdasd",
+        "status": "asd",
+        "titulo": "12"
+    }
+]

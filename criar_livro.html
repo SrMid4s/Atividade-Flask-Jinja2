@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <main>
+        {% block conteudo %} 
+        <h3>Criar Livro</h3>
+        <form action="/biblioteca/criar" method="POST">
+            <label>ISBN: <input type="text" name="isbn" required></label><br>
+            <label>titulo: <input type="text" name="titulo" required></label><br>
+            <label>Autor: <input type="text" name="autor" required></label><br>
+            <label>Genero: <input type="text" name="genero" required></label><br>
+            <label>Ano publicação: <input type="text" name="genero" required></label><br>
+            <label>Editora: <input type="text" name="editora" required></label><br>
+            <label>Paginas: <input type="text" name="paginas" required></label><br>
+            <label>Status: <input type="text" name="status" required></label><br>
+            <label>localização: <input type="text" name="localizacao" required></label><br>
+            <button type="submit">New</button>
+            
+            
+            
+        </form>
+        
+        
+        {% endblock %}
+    </main>
+</body>
+</html>
